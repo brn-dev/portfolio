@@ -161,6 +161,24 @@ article.project,
   text-decoration: none;
 }
 
+.project-copy {
+  display: grid;
+  grid-template-columns: clamp(2rem, 4vw, 2.5rem) minmax(0, 1fr);
+  column-gap: clamp(0.625rem, 2vw, 1.125rem);
+  align-items: center;
+}
+
+.project-icon {
+  grid-row: span 2;
+  width: 100%;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  color: var(--accent);
+}
+
 .project h2 {
   font-size: 1.625rem;
   letter-spacing: -0.025em;
@@ -216,10 +234,16 @@ video:focus-visible {
 
 .featured {
   display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 5fr);
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
   align-items: center;
   gap: clamp(1rem, 4vw, 2.5rem);
   padding: 1.5rem 0;
+}
+
+.featured .project-icon {
+  grid-row: auto;
+  width: 112%;
+  justify-self: center;
 }
 
 .featured h2 {
@@ -233,6 +257,7 @@ video:focus-visible {
 }
 
 .featured p {
+  grid-column: 2;
   max-width: 32ch;
   margin-top: 0.65rem;
 }
@@ -353,13 +378,34 @@ figcaption {
   .qr-card { width: 100%; max-width: 360px; justify-self: center; }
 }
 
-@media (max-width: 36rem) {
+@media (max-width: 44rem) {
   .featured {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-icon {
+    grid-row: auto;
+  }
+
+  .project-copy p {
+    grid-column: 1 / -1;
+  }
+
+  .featured p {
+    max-width: none;
   }
 }
 
 @media (max-width: 27rem) {
+  article.project,
+  .app-project {
+    gap: 0.625rem;
+  }
+
+  .project h2 {
+    font-size: clamp(1.25rem, 6.25vw, 1.5rem);
+  }
+
   #z2-plus-c {
     grid-template-columns: minmax(0, 1fr);
     gap: 0;
