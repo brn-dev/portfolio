@@ -6,7 +6,7 @@ Personal portfolio at [dominikbaron.eu](https://dominikbaron.eu/). The site uses
 
 The [Pages workflow](.github/workflows/pages.yml) publishes the site on every push to `main`. In [this repository's Pages settings](https://github.com/brn-dev/portfolio/settings/pages), use **GitHub Actions** as the source and `dominikbaron.eu` as the custom domain. GitHub manages the domain in those settings and [ignores a repository CNAME file for Actions deployments](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
 
-Relative paths let the site run at [brn-dev.github.io/portfolio/](https://brn-dev.github.io/portfolio/) before the domain is connected. The artist site, Hummingbird Synth and Fractal Explorer stay on their own GitHub Pages URLs.
+The [original portfolio URL](https://brn-dev.github.io/portfolio/) redirects to [dominikbaron.eu](https://dominikbaron.eu/). The artist site has its own domain at [z2c.at](https://z2c.at/). Hummingbird Synth and Fractal Explorer use their own GitHub Pages URLs.
 
 ## Sharing
 
@@ -16,4 +16,4 @@ Open [the QR panel](https://dominikbaron.eu/#qr) to share the homepage, an order
 
 **Download QR code** saves a captioned PNG. The panel loads [qrcode-generator 2.0.4](https://github.com/kazuhikoarase/qrcode-generator) from `assets/vendor/` on demand and generates the image locally.
 
-The z²+c buttons and QR codes follow the first available track on each service in the [artist's Music list](https://brn-dev.github.io/z2-plus-c/#music). The links in `index.html` point to Ponder until the list loads and also work without JavaScript.
+The z²+c buttons and QR codes follow the first available track on each service in the [artist's Music list](https://z2c.at/#music). The portfolio loads that list from the z²+c project link in `index.html`. The links to Ponder work while the list loads and when JavaScript is disabled.
