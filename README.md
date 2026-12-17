@@ -10,6 +10,8 @@ The [original portfolio URL](https://brn-dev.github.io/portfolio/) redirects to 
 
 ## Search and link previews
 
+When adding or changing projects, review both `meta[name="description"]` and `meta[property="og:description"]` in `index.html` before publishing. Keep the summaries focused on research and music. Leave Hummingbird Synth and Fractal Explorer out of both descriptions.
+
 The [sitemap](https://dominikbaron.eu/sitemap.xml) lists the homepage and the public thesis PDF. Keep highlight parameters and section links out of the sitemap. They all share the homepage’s canonical URL.
 
 The profile and thesis metadata live in the JSON-LD block in `index.html`. The 1200 × 630 link preview uses [the portfolio artwork](assets/social.png).
