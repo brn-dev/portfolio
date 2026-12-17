@@ -3,11 +3,65 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Dominik Baron's projects in robot learning, music, and fractals.">
-  <title>Dominik Baron</title>
+  <title>Dominik Baron | Machine Learning &amp; Swarm Robotics</title>
+  <meta name="description" content="Dominik Baron studies multi-agent reinforcement learning and robot coordination. Explore SwarmBots, his MSc thesis at JKU Linz and his music as z²+c.">
+  <meta name="robots" content="max-image-preview:large">
   <link rel="canonical" href="https://dominikbaron.eu/">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dominik Baron">
+  <meta property="og:title" content="Dominik Baron | Machine Learning &amp; Swarm Robotics">
+  <meta property="og:description" content="How do robots learn to work together? Explore my SwarmBots research, my music as z²+c and my browser experiments with sound and fractals.">
+  <meta property="og:url" content="https://dominikbaron.eu/">
+  <meta property="og:image" content="https://dominikbaron.eu/assets/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dominik Baron, machine learning researcher. Icons for SwarmBots, his thesis, music, synthesizer and fractal explorer.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://dominikbaron.eu/#website",
+          "url": "https://dominikbaron.eu/",
+          "name": "Dominik Baron"
+        },
+        {
+          "@type": "ProfilePage",
+          "url": "https://dominikbaron.eu/",
+          "isPartOf": { "@id": "https://dominikbaron.eu/#website" },
+          "mainEntity": {
+            "@type": "Person",
+            "@id": "https://dominikbaron.eu/#dominik-baron",
+            "name": "Dominik Baron",
+            "url": "https://dominikbaron.eu/",
+            "jobTitle": "Machine learning researcher",
+            "knowsAbout": ["Multi-agent reinforcement learning", "Swarm robotics", "Decentralized control"],
+            "alumniOf": { "@type": "CollegeOrUniversity", "name": "Johannes Kepler University Linz" },
+            "sameAs": ["https://github.com/brn-dev"]
+          },
+          "mentions": [
+            {
+              "@type": "SoftwareSourceCode",
+              "name": "SwarmBots",
+              "codeRepository": "https://github.com/brn-dev/swarm-bots",
+              "description": "A GPU-accelerated benchmark for multi-agent reinforcement learning with self-assembling robots."
+            },
+            {
+              "@type": "Thesis",
+              "name": "SwarmBots: A GPU-Accelerated Multi-Agent Continuous Control Benchmark with Transformer Baselines",
+              "author": { "@id": "https://dominikbaron.eu/#dominik-baron" },
+              "url": "https://dominikbaron.eu/thesis/MSc%20Thesis.pdf"
+            },
+            { "@type": "MusicGroup", "@id": "https://z2c.at/#artist", "name": "z²+c", "url": "https://z2c.at/" }
+          ]
+        }
+      ]
+    }
+  </script>
   <link rel="stylesheet" href="styles.css?v=6">
   <script src="highlights.js" defer></script>
   <script src="assets/share.js?v=5" defer></script>
@@ -52,7 +106,7 @@
   <main>
     <details class="about">
       <summary>
-        Austrian ML researcher
+        Austrian machine learning researcher
         <span>About me <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
       </summary>
       <div class="about-content">
@@ -92,7 +146,7 @@
             <h2 id="swarmbots-title">
               <a href="https://github.com/brn-dev/swarm-bots">SwarmBots&nbsp;<span class="arrow" aria-hidden="true">↗</span></a>
             </h2>
-            <p>A GPU-accelerated reinforcement learning benchmark for self-assembling robots.</p>
+            <p>A GPU-accelerated benchmark for multi-agent reinforcement learning with self-assembling robots.</p>
           </div>
           <div class="demos">
             <figure>
@@ -119,10 +173,10 @@
               <path d="m2 15 18-8 18 8-18 8zM9 18.2v9.3Q20 35 31 27.5v-9.3M37 15.5V27"/>
             </svg>
             <h2 id="thesis-title">MSc thesis</h2>
-            <p>Thesis and experiment code for transformer-based control of robot swarms.</p>
+            <p>For my master’s thesis at JKU Linz, I studied how transformers control robot swarms.</p>
           </div>
           <div class="project-actions">
-            <a href="thesis/MSc%20Thesis.pdf" type="application/pdf" aria-label="Open MSc thesis PDF" title="Open PDF">
+            <a href="thesis/MSc%20Thesis.pdf" type="application/pdf" aria-label="Read my SwarmBots master’s thesis (PDF)" title="SwarmBots: A GPU-Accelerated Multi-Agent Continuous Control Benchmark with Transformer Baselines (PDF)">
               <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M4 23V1h10l6 6v16H4Zm10-22v6h6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
                 <text x="12" y="17" fill="currentColor" font-size="7" font-weight="700" text-anchor="middle">PDF</text>
@@ -142,7 +196,7 @@
             <ellipse cx="28.5" cy="25.5" rx="4.7" ry="3.6" transform="rotate(-20 28.5 25.5)" fill="currentColor"/>
           </svg>
           <h2 id="music-title">z²+c&nbsp;<span class="arrow" aria-hidden="true">↗</span></h2>
-          <p id="music-description">My music project.</p>
+          <p id="music-description">My music project, formerly Formic Heist.</p>
         </a>
         <div class="project-actions">
           <a href="https://open.spotify.com/track/3eAiBPY3VpMuU9Klkc1Mof" aria-label="Listen to Ponder on Spotify" title="Ponder on Spotify">

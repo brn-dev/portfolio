@@ -8,6 +8,12 @@ The [Pages workflow](.github/workflows/pages.yml) publishes the site on every pu
 
 The [original portfolio URL](https://brn-dev.github.io/portfolio/) redirects to [dominikbaron.eu](https://dominikbaron.eu/). The artist site has its own domain at [z2c.at](https://z2c.at/). Hummingbird Synth and Fractal Explorer use their own GitHub Pages URLs.
 
+## Search and link previews
+
+The [sitemap](https://dominikbaron.eu/sitemap.xml) lists the homepage and the public thesis PDF. Keep highlight parameters and section links out of the sitemap. They all share the homepage’s canonical URL.
+
+The profile and thesis metadata live in the JSON-LD block in `index.html`. The 1200 × 630 link preview uses [the portfolio artwork](assets/social.png).
+
 ## Sharing
 
 Use [`?h=swarmbots,msc-thesis`](https://dominikbaron.eu/?h=swarmbots,msc-thesis) to highlight projects in order. Repeated `highlight` parameters also work.
