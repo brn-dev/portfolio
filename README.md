@@ -12,9 +12,17 @@ The [original portfolio URL](https://brn-dev.github.io/portfolio/) redirects to 
 
 When adding or changing projects, review both `meta[name="description"]` and `meta[property="og:description"]` in `index.html` before publishing. Keep the summaries focused on research and music. Leave Hummingbird Synth and Fractal Explorer out of both descriptions.
 
-The [sitemap](https://dominikbaron.eu/sitemap.xml) lists the homepage and the public thesis PDF. Keep highlight parameters and section links out of the sitemap. They all share the homepage’s canonical URL.
+The [sitemap](https://dominikbaron.eu/sitemap.xml) lists the homepage, the macro gallery and the public thesis PDF. Keep highlight parameters and section links out of the sitemap. They all share the homepage’s canonical URL.
 
 The profile and thesis metadata live in the JSON-LD block in `index.html`. The 1200 × 630 link preview uses [the portfolio artwork](assets/social.png).
+
+## Macro photography
+
+The homepage links to [the gallery](macro/index.html) with an inline camera icon. Keep photo files and gallery scripts on the gallery page so the homepage never requests them.
+
+For each photograph, export two WebP files with the same name. Put a small preview in `macro/thumbs/` and the larger image in `macro/photos/`. Apply the camera orientation and strip location and camera metadata before publishing. Keep originals outside the deployed folders.
+
+Add a link to the larger file inside `.gallery` in `macro/index.html`. Use a 600 × 800 thumbnail with descriptive alt text and `loading="lazy"`. Include a `.caption` with the common name and a `.taxon` with the scientific name. If the species is uncertain, use the genus or family. The viewer reuses these captions and follows the order of the links. The links also work without JavaScript.
 
 ## Sharing
 
