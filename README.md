@@ -22,7 +22,7 @@ The homepage links to [the gallery](macro/index.html) with an inline camera icon
 
 For each photograph, export two WebP files with the same name. Put a small preview in `macro/thumbs/` and the larger image in `macro/photos/`. Apply the camera orientation and strip location and camera metadata before publishing. Keep originals outside the deployed folders.
 
-Add a link to the larger file inside `.gallery` in `macro/index.html`. Use a 600 × 800 thumbnail with descriptive alt text and `loading="lazy"`. Include a `.caption` with the common name and a `.taxon` with the scientific name. If the species is uncertain, use the genus or family. The viewer reuses these captions and follows the order of the links. The links also work without JavaScript.
+Add a link to the larger file inside `.gallery` in `macro/index.html`. Use a 600 × 800 thumbnail with descriptive alt text and `loading="lazy"`. Include a `.caption` with the common name and a `.taxon` with the scientific name. For distinct animals in a single photo, list their scientific names in the same order as the common names, separated by a middle dot. If the species is uncertain, use the narrowest group the photo supports. The viewer reuses these captions and follows the order of the links. The links also work without JavaScript.
 
 ## Sharing
 

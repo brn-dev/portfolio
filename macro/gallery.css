@@ -71,6 +71,10 @@ h1 {
   color: var(--muted);
 }
 
+.taxon i {
+  display: inline-block;
+}
+
 @media (max-width: 58rem) {
   .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
