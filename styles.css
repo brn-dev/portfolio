@@ -275,10 +275,26 @@ video:focus-visible {
   text-decoration: none;
 }
 
-.featured p {
+.featured p,
+.featured .project-actions {
   grid-column: 2;
-  max-width: 32ch;
   margin-top: 0.65rem;
+}
+
+.featured p {
+  max-width: 32ch;
+}
+
+.featured .project-actions {
+  flex-wrap: wrap;
+  font-size: 0.875rem;
+}
+
+.featured .project-actions a {
+  grid-auto-flow: column;
+  gap: 0.25rem;
+  padding-inline: 0.5rem;
+  text-decoration: none;
 }
 
 .demos {
@@ -407,7 +423,8 @@ figcaption {
     grid-row: auto;
   }
 
-  .project-copy p {
+  .project-copy p,
+  .featured .project-actions {
     grid-column: 1 / -1;
   }
 
