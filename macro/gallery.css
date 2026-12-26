@@ -20,16 +20,23 @@ body {
 }
 
 .site-header {
-  margin: 0.75rem 0 clamp(1.25rem, 3vw, 2rem);
+  margin: 0.75rem 0 0.5rem;
+  row-gap: 0.5rem;
 }
 
 h1 {
   font-size: clamp(1.95rem, 9.5vw, 4.5rem);
 }
 
-#count {
+#count,
+.camera {
   font-size: 0.875rem;
   color: var(--muted);
+}
+
+.camera {
+  margin-bottom: clamp(1.25rem, 3vw, 2rem);
+  text-wrap: balance;
 }
 
 .gallery {
